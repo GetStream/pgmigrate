@@ -6,13 +6,13 @@ toolchain go1.26.11
 
 require (
 	github.com/jackc/pglogrepl v0.0.0-20260401131349-e37c41485510
-	github.com/jackc/pgx/v5 v5.12.0
+	github.com/jackc/pgx/v5 v5.13.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0
-	golang.org/x/sync v0.24.0
-	modernc.org/sqlite v1.62.0
+	golang.org/x/sync v0.25.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
