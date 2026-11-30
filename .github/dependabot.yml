@@ -4,7 +4,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    # One PR for the graph, not one per CVE. A Go 1.25 floor change still
+    # One PR for the graph, not one per CVE. A Go 1.26 floor change still
     # wants a human, so majors stay ungrouped.
     groups:
       go-modules:
