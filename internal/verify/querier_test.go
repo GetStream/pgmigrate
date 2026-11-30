@@ -7,6 +7,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
+	"github.com/jackc/pgx/v5/pgtype"
 )
 
 // keyLadder is a querier that answers keyLadderQuery from a literal table, so the
@@ -70,6 +71,7 @@ func (r *ladderRows) FieldDescriptions() []pgconn.FieldDescription { return nil 
 func (r *ladderRows) Values() ([]any, error)                       { return nil, nil }
 func (r *ladderRows) RawValues() [][]byte                          { return nil }
 func (r *ladderRows) Conn() *pgx.Conn                              { return nil }
+func (r *ladderRows) TypeMap() *pgtype.Map                         { return nil }
 
 type errorRow struct{ err error }
 
